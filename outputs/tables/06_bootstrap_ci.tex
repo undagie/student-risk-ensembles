@@ -1,0 +1,23 @@
+\begin{table}[ht]
+\caption{Bootstrap 95% CI for AUC-ROC and AUC-PR (n_boot=2000).}
+\label{tab:bootstrap-ci}
+\begin{tabular}{lrrrrrr}
+\toprule
+model & AUC\_point & AUC\_CI\_lo & AUC\_CI\_hi & AUC-PR\_point & AUC-PR\_CI\_lo & AUC-PR\_CI\_hi \\
+\midrule
+Calibrated Stacking & 0.8384 & 0.7740 & 0.8953 & 0.9387 & 0.9040 & 0.9680 \\
+XGBoost & 0.8373 & 0.7737 & 0.8920 & 0.9406 & 0.9100 & 0.9663 \\
+XGBoost (tuned) & 0.8365 & 0.7683 & 0.8936 & 0.9381 & 0.9040 & 0.9672 \\
+RF (tuned) & 0.8359 & 0.7702 & 0.8928 & 0.9377 & 0.9015 & 0.9670 \\
+LightGBM & 0.8335 & 0.7666 & 0.8909 & 0.9344 & 0.8974 & 0.9655 \\
+LightGBM (tuned) & 0.8304 & 0.7641 & 0.8880 & 0.9357 & 0.9018 & 0.9654 \\
+CatBoost (tuned) & 0.8304 & 0.7621 & 0.8905 & 0.9337 & 0.8943 & 0.9663 \\
+CatBoost & 0.8283 & 0.7609 & 0.8880 & 0.9342 & 0.8947 & 0.9648 \\
+Random Forest & 0.8271 & 0.7572 & 0.8873 & 0.9306 & 0.8880 & 0.9651 \\
+FT-Transformer & 0.7213 & 0.6408 & 0.7936 & 0.8928 & 0.8420 & 0.9351 \\
+Logistic Regression & 0.7151 & 0.6317 & 0.7912 & 0.8888 & 0.8364 & 0.9329 \\
+SVM-RBF & 0.7040 & 0.6168 & 0.7860 & 0.8776 & 0.8238 & 0.9265 \\
+TabNet & 0.6396 & 0.5513 & 0.7213 & 0.8537 & 0.7959 & 0.9072 \\
+\bottomrule
+\end{tabular}
+\end{table}

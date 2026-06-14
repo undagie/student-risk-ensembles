@@ -1,0 +1,16 @@
+{
+  "params": {
+    "iterations": 1000,
+    "depth": 8,
+    "learning_rate": 0.00948558737914318,
+    "l2_leaf_reg": 8.682888178773243,
+    "bagging_temperature": 0.787790798014639,
+    "border_count": 185,
+    "auto_class_weights": null
+  },
+  "best_auc": 0.8017126846663271,
+  "n_trials": 200,
+  "elapsed_seconds": 4654.1,
+  "resampling": "none (cost-sensitive class weighting)",
+  "n_features": 27
+}

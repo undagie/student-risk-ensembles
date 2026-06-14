@@ -1,0 +1,19 @@
+{
+  "params": {
+    "n_estimators": 950,
+    "num_leaves": 44,
+    "max_depth": 7,
+    "learning_rate": 0.002240829079869414,
+    "subsample": 0.7756856614646244,
+    "colsample_bytree": 0.5069123677585955,
+    "reg_alpha": 1.1096677659155099e-07,
+    "reg_lambda": 0.007514481425215145,
+    "min_child_samples": 14,
+    "class_weight": "balanced"
+  },
+  "best_auc": 0.7963508556086338,
+  "n_trials": 200,
+  "elapsed_seconds": 529.5,
+  "resampling": "none (cost-sensitive class weighting)",
+  "n_features": 27
+}

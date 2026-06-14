@@ -1,0 +1,15 @@
+{
+  "params": {
+    "n_estimators": 950,
+    "max_depth": 14,
+    "min_samples_split": 7,
+    "min_samples_leaf": 1,
+    "max_features": "sqrt",
+    "class_weight": "balanced_subsample"
+  },
+  "best_auc": 0.7986064841069215,
+  "n_trials": 200,
+  "elapsed_seconds": 2062.6,
+  "resampling": "none (cost-sensitive class weighting)",
+  "n_features": 27
+}

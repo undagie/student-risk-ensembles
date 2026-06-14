@@ -1,0 +1,40 @@
+# Pin Torch CUDA wheels eksplisit (pola A, GPU_CUDA_NOTES.md).
+# Ganti tag cu121 -> cu118 / cu124 sesuai versi CUDA toolkit di server (cek nvidia-smi).
+# Di laptop CPU-only, baris ini tetap aman: pip akan jatuh ke wheel CPU bila
+# wheel CUDA tidak tersedia untuk platform.
+--extra-index-url https://download.pytorch.org/whl/cu121
+torch==2.5.1+cu121
+torchvision==0.20.1+cu121
+torchaudio==2.5.1+cu121
+numpy>=1.26
+pandas>=2.1
+scikit-learn>=1.4
+scipy>=1.12
+imbalanced-learn>=0.12
+matplotlib>=3.8
+seaborn>=0.13
+optuna>=3.5
+tqdm>=4.66
+pyyaml>=6.0
+tabulate>=0.9
+
+# Tabular DL baselines
+pytorch-tabnet>=4.1
+# rtdl  contains FT-Transformer reference & SAINT reference impls
+rtdl-revisiting-models>=0.0.2
+rtdl-num-embeddings>=0.0.11
+
+# Gradient boosting baselines
+xgboost>=2.0
+lightgbm>=4.3
+catboost>=1.2
+
+# Statistical testing
+statsmodels>=0.14
+
+# Interpretability (feature importance, SHAP)
+shap>=0.44
+
+# Jupyter
+jupyter>=1.0
+ipykernel>=6.29

@@ -1,0 +1,15 @@
+\begin{table}[ht]
+\caption{Cost-sensitive threshold sweep on the D2 test set (stacking).}
+\label{tab:cost-sweep}
+\begin{tabular}{rrrrrrrrrrrr}
+\toprule
+cost\_ratio\_FN\_FP & threshold & expected\_total\_cost & Recall\_at\_risk & Precision\_at\_risk & F1\_at\_risk & MCC & BalancedAcc & TP\_at\_risk\_caught & FN\_at\_risk\_missed & FP\_false\_alarm & TN\_safe\_cleared \\
+\midrule
+1.0000 & 0.2482 & 33.0000 & 0.4894 & 0.7188 & 0.5823 & 0.4845 & 0.7108 & 23 & 24 & 9 & 124 \\
+2.0000 & 0.5682 & 53.0000 & 0.8085 & 0.5205 & 0.6333 & 0.4879 & 0.7727 & 38 & 9 & 35 & 98 \\
+5.0000 & 0.5831 & 74.0000 & 0.8511 & 0.5063 & 0.6349 & 0.4937 & 0.7789 & 40 & 7 & 39 & 94 \\
+10.0000 & 0.7221 & 80.0000 & 0.9787 & 0.3966 & 0.5644 & 0.4151 & 0.7262 & 46 & 1 & 70 & 63 \\
+20.0000 & 0.7221 & 90.0000 & 0.9787 & 0.3966 & 0.5644 & 0.4151 & 0.7262 & 46 & 1 & 70 & 63 \\
+\bottomrule
+\end{tabular}
+\end{table}
